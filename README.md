@@ -310,6 +310,7 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💎 [Are.na](https://www.are.na/) — collect and organize visual research.
 - 🆓 [Designspiration](https://www.designspiration.com/) — visual inspiration discovery.
 - ⚪ [Museo](https://museo.app/) — visual discovery and inspiration for creative projects.
+- 🆓 [Design Details](https://designdetails.io/) — hand-picked real website designs with full-page captures, sections, motion recordings and measured fonts and colours.
 
 ### Design Resource Directories
 
