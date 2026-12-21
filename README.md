@@ -156,6 +156,7 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Fontpair](https://www.fontpair.co/) — font pairing inspiration.
 - 🆓 [Typewolf](https://www.typewolf.com/) — typography inspiration and recommendations.
 - 🆓 [Fonts In Use](https://fontsinuse.com/) — real-world typography archive.
+- [Free Bubble Letters](https://freebubbleletters.org/) — Lay out rounded lettering for banners and stencils, then export a multi-page PDF or a single-page PNG.
 - 🆓 [WhatTheFont](https://www.myfonts.com/pages/whatthefont) — identify fonts from images.
 - 💎 [Fontjoy](https://fontjoy.com/) — generate and explore font pairings.
 - 🆓 [Typescale](https://typescale.com/) — preview and tune typographic scales.
