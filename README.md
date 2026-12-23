@@ -52,6 +52,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - [Print and Packaging Design](#print-and-packaging-design)
 - [Presentation Design](#presentation-design)
 - [3D, Architecture and Spatial Design](#3d-architecture-and-spatial-design)
+- [Motion and Interactive Design](#motion-and-interactive-design)
+- [Accessibility and Design QA](#accessibility-and-design-qa)
 - [Branding and Identity](#branding-and-identity)
 - [UX Research and Testing](#ux-research-and-testing)
 - [Design Systems and Developer Handoff](#design-systems-and-developer-handoff)
@@ -455,10 +457,7 @@ These services provide free access to at least some of their listed material. �
 - 💎 [Gamma](https://gamma.app/) — create presentations and documents with AI-assisted layouts.
 - 💎 [Slidesgo](https://slidesgo.com/) — presentation templates for Google Slides and PowerPoint; check each template's terms.
 
-## Accessibility and Design QA
-
 ## 3D, Architecture and Spatial Design
-
 
 ### Architecture, 3D Models and Technical Resources
 
@@ -486,6 +485,7 @@ These services provide free access to at least some of their listed material. �
 - ⚪ [MatWeb](https://www.matweb.com/) — searchable material properties database for engineering and product design.
 - ⚪ [Raumprobe](https://www.raumprobe.com/) — material library and surface references for architecture and interior design.
 
+## Motion and Interactive Design
 
 - 💎 [Rive](https://rive.app/) — design interactive animations for apps, games, and websites.
 - 🆓 [GSAP](https://gsap.com/) — create performant, timeline-based web animations.
@@ -494,6 +494,8 @@ These services provide free access to at least some of their listed material. �
 - 💎 [LottieFiles](https://lottiefiles.com/) — create, edit, and ship lightweight Lottie animations.
 - 💎 [Jitter](https://jitter.video/) — create motion graphics for social media and product interfaces.
 - 💎 [Spline](https://spline.design/) — design and publish interactive 3D experiences for the web.
+
+## Accessibility and Design QA
 
 - 🆓 [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) — check text and background contrast.
 - 💎 [Stark](https://www.getstark.co/) — accessibility tools for design and development.

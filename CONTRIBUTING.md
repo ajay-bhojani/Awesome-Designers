@@ -57,7 +57,7 @@ Do not add promotional claims, referral links, tracking links, affiliate links, 
 
 ## Reporting a problem
 
-If you find a broken link, outdated description, duplicate, or inappropriate listing, open an issue using the relevant issue template.
+If you find a broken link, outdated description, duplicate, or inappropriate listing, open an issue using the **Resource correction** template, or a blank issue if the template does not fit.
 
 ## Review process
 

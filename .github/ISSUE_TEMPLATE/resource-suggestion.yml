@@ -1,0 +1,54 @@
+name: Resource suggestion
+description: Suggest a useful design resource for the directory.
+title: "[Resource]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Suggest one relevant resource. Please check the README for duplicates first."
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: Official name of the tool or resource
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - Design software
+        - UI/UX and product design
+        - Graphic design and illustration
+        - Fonts and typography
+        - Icons, photos and assets
+        - 3D and motion
+        - AI tools
+        - Learning and communities
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it help designers do?
+      description: Use a short, factual description in your own words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked that this resource is not already listed.
+          required: true
+        - label: I used the official resource URL and did not include an affiliate or referral link.
+          required: true
