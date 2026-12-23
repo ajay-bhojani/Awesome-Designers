@@ -256,6 +256,7 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [uiGradients](https://uigradients.com/) — gradient inspiration.
 - 🆓 [Gradient Hunt](https://gradienthunt.com/) — gradient palettes.
 - 🆓 [Color.review](https://color.review/) — accessible color combinations.
+- 🆓 [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) — check WCAG 2.1/2.2 title contrast over semi-transparent scrims, preview 6 social safe-zone crops, and copy zero-CLS HTML5 poster markup in the browser.
 
 ## Branding and Identity
 
