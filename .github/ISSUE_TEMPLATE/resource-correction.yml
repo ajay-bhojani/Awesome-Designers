@@ -1,0 +1,38 @@
+name: Resource correction
+description: Report a broken, outdated, duplicate, or misleading listing.
+title: "[Correction]: "
+labels: ["resource correction"]
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Resource name or README link
+      placeholder: Name of the listing
+    validations:
+      required: true
+  - type: dropdown
+    id: issue
+    attributes:
+      label: What needs correcting?
+      options:
+        - Broken or redirected link
+        - Outdated description
+        - Incorrect pricing or access label
+        - Duplicate listing
+        - Incorrect category
+        - Licensing or usage concern
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain what is wrong and provide a reliable source where possible.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Supporting source (optional)
+      placeholder: https://example.com/
