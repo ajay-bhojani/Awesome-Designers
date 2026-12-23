@@ -505,6 +505,7 @@ These services provide free access to at least some of their listed material. �
 ## Motion and Interactive Design
 
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — local, MIT-licensed toolkit for assembling footage, adding captions, and rendering videos through a coding agent.
+- [Wan for ComfyUI](https://github.com/AceDataCloud/WanComfyUI) — adds nodes for drafting motion from a reference image and retrieving the completed clip in the same graph. (Metered generation.)
 
 ## Learning and Tutorials
 
