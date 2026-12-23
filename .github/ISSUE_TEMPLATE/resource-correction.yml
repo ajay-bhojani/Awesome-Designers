@@ -1,7 +1,7 @@
 name: Resource correction
 description: Report a broken, outdated, duplicate, or misleading listing.
 title: "[Correction]: "
-labels: ["resource correction"]
+labels: ["bug"]
 body:
   - type: input
     id: listing

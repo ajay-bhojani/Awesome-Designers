@@ -1,7 +1,7 @@
 name: Resource suggestion
 description: Suggest a useful design resource for the directory.
 title: "[Resource]: "
-labels: ["resource suggestion"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
