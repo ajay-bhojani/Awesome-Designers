@@ -158,6 +158,22 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Radix UI](https://www.radix-ui.com/) — open-source component primitives and themes for accessible interfaces.
 - 🆓 [Skeleton](https://www.skeleton.dev/) — adaptive design system with Tailwind utilities and components.
 
+### Additional UI Components and Design Systems
+
+- [Aceternity UI](https://ui.aceternity.com/) — animated React and Next.js components, sections, and landing-page blocks, with a free component collection and paid templates.
+- [daisyUI](https://daisyui.com/) — Tailwind CSS component library with semantic class names, themes, and ready-made interface elements.
+- [Float UI](https://floatui.com/) — free, open-source Tailwind CSS components and responsive website templates.
+- [Geist Design System](https://vercel.com/geist/introduction) — Vercel's design system covering interface components, colors, typography, and brand foundations.
+- [Konsta UI](https://konstaui.com/) — mobile UI components with iOS and Material Design styles for React, Vue, and Svelte.
+- [Page UI](https://pageui.dev/) — free, open-source landing-page components and templates for React and Tailwind CSS.
+- [Radix Themes](https://www.radix-ui.com/themes) — pre-styled React components built on accessible Radix primitives.
+- [Ruixen UI](https://ruixen.com/) — React sections and components for shadcn-based projects, with a free catalog and paid templates.
+- [Spectrum UI](https://ui.spectrumhq.in/docs) — open-source, animation-ready React components and blocks for dashboards and web applications.
+- [TailGrids](https://tailgrids.com/) — Tailwind CSS and React component library with reusable blocks, templates, and Figma resources.
+- [Once UI](https://once-ui.com/) — open-source design system for React and Next.js, with components, charts, and visual effects.
+- [Inspira UI](https://docs.inspira-ui.com/docs/en) — open-source animated components for Vue and Nuxt interfaces.
+
+
 ## Fonts and Typography
 
 - 🆓 [Bunny Fonts](https://fonts.bunny.net/) — privacy-focused web font library and an alternative to Google Fonts.
@@ -242,6 +258,14 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Doodle Ipsum](https://doodleipsum.com/) — customizable placeholder illustrations for prototypes and web projects.
 - 🆓 [SketchValley](https://sketchvalley.com/) — searchable illustration library with browser-based SVG and image tools.
 
+### Additional Icon Libraries and Logo Resources
+
+- [Lordicon](https://lordicon.com/) — animated icon library with thousands of free icons alongside premium collections.
+- [Pixelarticons](https://pixelarticons.com/) — pixel-art icon family with a free MIT-licensed collection and additional paid packs.
+- [SVGL](https://svgl.app/) — open-source collection of brand logos in SVG format for design and development projects.
+- [UXWing](https://uxwing.com/) — downloadable SVG and PNG icons for interface and web design; the provider states that its icons can be used commercially without attribution.
+
+
 ## Photos, Videos and Stock Assets
 
 ### Photos
@@ -323,6 +347,12 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Huemint](https://huemint.com/) — generate color schemes for brands, websites, and graphic design with machine learning.
 - 🆓 [Khroma](https://www.khroma.co/) — discover and save color palettes generated from your color preferences.
 
+### Additional Color Utilities
+
+- [ColorSpace](https://mycolor.space/) — generate color palettes and gradients from a selected color.
+- [OKLCH Color Picker](https://oklch.com/) — interactive color picker and converter for the OKLCH color space.
+
+
 ## Branding and Identity
 
 - 🆓 [Logoipsum](https://logoipsum.com/) — collection of placeholder logos for branding concepts, presentations, and design mockups.
@@ -364,6 +394,12 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Cool Backgrounds](https://coolbackgrounds.io/) — generated background artwork.
 - 💎 [Haikei](https://haikei.app/) — generate SVG shapes and backgrounds.
 - 💎 [PatternPad](https://patternpad.com/) — create repeating patterns.
+
+### Additional Pattern Tools
+
+- [Patterninja](https://patterninja.com/) — browser-based pattern maker for combining images and creating repeatable designs.
+- [SVG Wave](https://svgwave.in/) — generate customizable SVG wave shapes and gradient backgrounds.
+
 
 ## Inspiration and Portfolios
 
@@ -442,6 +478,12 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Email Love](https://emaillove.com/) — curated email design examples and newsletter inspiration.
 - 🆓 [HUDS+GUIS](https://www.hudsandguis.com/) — visual references and resources for fictional interfaces, HUDs, and game UI.
 
+### Focused UI Inspiration Galleries
+
+- [CTA.gallery](https://www.cta.gallery/) — curated gallery of call-to-action designs, organized by type such as buttons, forms, navigation, and pricing.
+- [Navbar Gallery](https://www.navbar.gallery/) — searchable collection of website navigation examples, including mobile patterns and menu styles.
+
+
 ## Wireframing, Prototyping and Collaboration
 
 - 🆓 [tldraw](https://www.tldraw.com/) — collaborative infinite canvas.
@@ -516,6 +558,11 @@ These services provide free access to at least some of their listed material. �
 - 🆓 [FontSpace](https://www.fontspace.com/) — downloadable fonts; check the license of each typeface before commercial use.
 
 
+### Additional Freebie Libraries
+
+- [Resource Boy](https://resourceboy.com/) — library of design downloads including mockups, fonts, textures, text effects, and graphic assets.
+
+
 ## Design to Code
 
 - 💎 [Anima](https://www.animaapp.com/) — convert design files into frontend code and prototypes.
@@ -571,6 +618,11 @@ These services provide free access to at least some of their listed material. �
 - ⚪ [MatWeb](https://www.matweb.com/) — searchable material properties database for engineering and product design.
 - ⚪ [Raumprobe](https://www.raumprobe.com/) — material library and surface references for architecture and interior design.
 
+### Browser-Based 3D Design
+
+- [Tinkercad](https://www.tinkercad.com/) — free browser-based tool for 3D design, electronics, and code-based projects.
+
+
 ## Motion and Interactive Design
 
 - 🆓 [GSAP](https://gsap.com/) — create performant, timeline-based web animations.
@@ -596,6 +648,12 @@ These services provide free access to at least some of their listed material. �
 - 🆓 [A11y Project](https://www.a11yproject.com/) — practical accessibility guidance.
 - 🆓 [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) — audit performance, accessibility, and more.
 - 💎 [Stark](https://www.getstark.co/) — accessibility tools for design and development.
+
+### Additional Accessibility Tools
+
+- [Coblis](https://www.color-blindness.com/coblis-color-blindness-simulator/) — simulate color-vision deficiencies on images, with processing performed locally in the browser.
+- [WAVE](https://wave.webaim.org/) — web accessibility evaluation tools that identify WCAG-related issues and support manual review.
+
 
 ## Motion and Interactive Design
 
