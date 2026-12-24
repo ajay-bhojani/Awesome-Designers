@@ -147,6 +147,17 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💳 [UI8](https://ui8.net/) — curated UI kits, templates, and creative assets.
 - 💳 [LS Graphics](https://www.ls.graphics/) — mockups, UI kits, and design resources.
 
+### Open-Source Component Libraries
+
+- 🆓 [Ant Design](https://ant.design/) — open-source React component library and design system.
+- 🆓 [Ark UI](https://ark-ui.com/) — headless, accessible UI components for React, Solid, Vue, and Svelte.
+- 🆓 [Bits UI](https://bits-ui.com/) — headless, unstyled, and accessible component primitives for Svelte.
+- 🆓 [Chakra UI](https://chakra-ui.com/) — accessible React components for building web applications and design systems.
+- 🆓 [Headless UI](https://headlessui.com/) — unstyled, accessible UI components designed to work with Tailwind CSS.
+- 🆓 [Mantine](https://mantine.dev/) — React component library with customizable components and hooks.
+- 🆓 [Radix UI](https://www.radix-ui.com/) — open-source component primitives and themes for accessible interfaces.
+- 🆓 [Skeleton](https://www.skeleton.dev/) — adaptive design system with Tailwind utilities and components.
+
 ## Fonts and Typography
 
 - 🆓 [Bunny Fonts](https://fonts.bunny.net/) — privacy-focused web font library and an alternative to Google Fonts.
