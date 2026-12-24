@@ -179,6 +179,14 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💎 [Fontjoy](https://fontjoy.com/) — generate and explore font pairings.
 - ⚪ [DaFont](https://www.dafont.com/) — community font directory; check each font's license.
 
+### Typography Tools and References
+
+- 🆓 [Beautiful Web Type](https://www.beautifulwebtype.com/) — curated guide to open-source typefaces for the web.
+- 🆓 [Fontsource](https://fontsource.org/) — browse and self-host open-source font families for web projects.
+- 🆓 [Free Faces](https://www.freefaces.gallery/) — curated collection of free typefaces; check each font's license.
+- 🆓 [Modern Font Stacks](https://modernfontstacks.com/) — copy-ready CSS system font stacks organized by type classification.
+- 🆓 [Typespiration](https://typespiration.com/) — web typography examples with font combinations, color palettes, and CSS.
+
 ## Icons and Illustrations
 
 ### Icons
@@ -294,6 +302,13 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💎 [Adobe Color](https://color.adobe.com/) — color wheel, themes, and accessibility tools.
 - 💎 [Realtime Colors](https://www.realtimecolors.com/) — preview color and typography combinations.
 - 💎 [Huetone](https://huetone.ardov.me/) — build accessible color systems.
+
+### Additional Color Tools
+
+- 🆓 [ColorBox](https://colorbox.io/) — generate accessible color palettes and color scales for design systems.
+- 🆓 [CSS Gradient](https://cssgradient.io/) — create linear and radial gradients and copy the generated CSS.
+- 🆓 [Huemint](https://huemint.com/) — generate color schemes for brands, websites, and graphic design with machine learning.
+- 🆓 [Khroma](https://www.khroma.co/) — discover and save color palettes generated from your color preferences.
 
 ## Branding and Identity
 
