@@ -216,6 +216,24 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💎 [Blush](https://blush.design/) — customizable illustration collections.
 - 💳 [MapSVG](https://mapsvg.com/) — customizable vector maps for design and web projects.
 
+### Additional Icon Libraries
+
+- 🆓 [Akar Icons](https://akaricons.com/) — rounded SVG icon set for interface and product design.
+- 🆓 [CSS.gg](https://css.gg/) — open-source icons available as CSS, SVG, and Figma assets.
+- 🆓 [Doodle Icons](https://khushmeen.com/icons.html) — hand-drawn icon collection available in SVG, PNG, and Figma formats (CC0).
+- 🆓 [Eva Icons](https://akveo.github.io/eva-icons/) — open-source icon set with outline and filled styles.
+- 🆓 [Feather Icons](https://feathericons.com/) — minimal open-source icons with customizable size, stroke, and color.
+- 🆓 [Humbleicons](https://humbleicons.com/) — simple, neutral SVG icons for personal and commercial projects.
+- 🆓 [Ionicons](https://ionic.io/ionicons) — MIT-licensed open-source icons for web, iOS, Android, and desktop apps.
+- 🆓 [MingCute Icons](https://www.mingcute.com/) — open-source icon family for web and mobile interfaces.
+- 🆓 [Sargam Icons](https://sargamicons.com/) — handcrafted icons available in line, duotone, and filled styles.
+- 🆓 [Supercons](https://supercons.vercel.app/) — open-source React icon set with a searchable icon catalogue.
+
+### Additional Illustration Tools
+
+- 🆓 [Doodle Ipsum](https://doodleipsum.com/) — customizable placeholder illustrations for prototypes and web projects.
+- 🆓 [SketchValley](https://sketchvalley.com/) — searchable illustration library with browser-based SVG and image tools.
+
 ## Photos, Videos and Stock Assets
 
 ### Photos
