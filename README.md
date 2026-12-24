@@ -274,6 +274,19 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💎 [Sketchfab](https://sketchfab.com/) — discover and publish 3D models; check individual licenses.
 - 💎 [Freesound](https://freesound.org/) — community sound library with varied Creative Commons licenses.
 
+### Additional Stock Photography
+
+- 🆓 [FOCA Stock](https://www.focastock.com/) — free stock photos, videos, and templates for creative and marketing projects.
+- 🆓 [ISO Republic](https://isorepublic.com/) — high-resolution stock photos and videos published under CC0.
+- 🆓 [Life of Pix](https://www.lifeofpix.com/) — curated collection of free high-resolution photography.
+- 🆓 [Nappy](https://nappy.co/) — diverse stock photography released under the CC0 license.
+- 🆓 [Picography](https://picography.co/) — high-resolution stock photography published under CC0.
+- 🆓 [ShotStash](https://shotstash.com/) — free stock photos and creative resources for designers and photographers.
+
+### Additional Stock Video
+
+- 🆓 [Dareful](https://dareful.com/) — free 4K and HD stock footage; review the linked Creative Commons license.
+
 ## Mockups and Presentation
 
 - 🆓 [Device Shots](https://deviceshots.com/) — browser-based device mockup generator for showcasing app and website screenshots.
@@ -409,6 +422,25 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - ⚪ [Motion Plus Design](https://motion-plus-design.com/watch/talks) — talks and presentations from motion design artists and studios.
 - ⚪ [Vidclue](https://vidclue.com/) — short-form video ideas and creative prompts for content makers.
 - 💳 [Frame Set](https://frameset.app/stills) — curated frames from commercials, films, and music videos.
+
+### UI and Product Interface Inspiration
+
+- 🆓 [BentoGrids](https://bentogrids.com/) — curated examples of bento-style layouts for websites and apps.
+- 🆓 [CallToInspiration](https://calltoinspiration.com/) — real website and app interface examples organized by UI pattern.
+- 🆓 [Details Matter](https://detailsmatter.framer.website/) — gallery of micro-interactions from websites and digital products.
+- 🆓 [Interface Index](https://interface-index.com/) — searchable collection of interface elements from B2B, SaaS, and desktop products.
+
+### Website and Ecommerce Inspiration
+
+- 🆓 [Best Website Gallery](https://bestwebsite.gallery/) — hand-picked website designs and visual references.
+- 🆓 [Dark Mode Design](https://www.darkmodedesign.com/) — curated showcase of dark-themed websites and interfaces.
+- 🆓 [ecomm.design](https://ecomm.design/) — gallery of ecommerce websites with platform and category references.
+
+### Email, Data and Specialist Visual References
+
+- 🆓 [Data Viz Project](https://datavizproject.com/) — reference library of chart, diagram, and data visualization types.
+- 🆓 [Email Love](https://emaillove.com/) — curated email design examples and newsletter inspiration.
+- 🆓 [HUDS+GUIS](https://www.hudsandguis.com/) — visual references and resources for fictional interfaces, HUDs, and game UI.
 
 ## Wireframing, Prototyping and Collaboration
 
