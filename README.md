@@ -581,6 +581,11 @@ These services provide free access to at least some of their listed material. �
 - 💎 [Jitter](https://jitter.video/) — create motion graphics for social media and product interfaces.
 - 💎 [Spline](https://spline.design/) — design and publish interactive 3D experiences for the web.
 
+### CSS Animation and Easing Utilities
+
+- 🆓 [Animista](https://animista.net/) — on-demand CSS animation library with controls for timing and generated code.
+- 🆓 [Easings.net](https://easings.net/) — visual cheat sheet for easing functions used in animation.
+
 ## Accessibility and Design QA
 
 - 🆓 [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) — check text and background contrast.
@@ -670,6 +675,11 @@ These services provide free access to at least some of their listed material. �
 - 💎 [TinyPNG](https://tinypng.com/) — compress PNG and JPEG images.
 - 💎 [QR Code Monkey](https://www.qrcode-monkey.com/) — create customizable QR codes.
 - 💎 [Convertio](https://convertio.co/) — convert between common file formats.
+
+### Image and Diagram Utilities
+
+- 🆓 [draw.io](https://www.drawio.com/) — free diagramming tool for flowcharts, wireframes, and technical diagrams.
+- 🆓 [ImageOptim](https://imageoptim.com/mac) — free, open-source macOS app for compressing images without visible quality loss.
 
 ## Contributing
 
