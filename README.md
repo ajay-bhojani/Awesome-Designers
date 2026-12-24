@@ -134,6 +134,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ## UI Kits, Templates and Design Systems
 
+- 🆓 [Uiverse](https://uiverse.io/) — community-built collection of UI elements and CSS components for web projects.
+
 - 💳 [UI8](https://ui8.net/) — curated UI kits, templates, and creative assets.
 - 💳 [LS Graphics](https://www.ls.graphics/) — mockups, UI kits, and design resources.
 - 🆓 [Freebiesbug](https://freebiesbug.com/) — free design resources and code snippets.
@@ -147,6 +149,9 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Atlassian Design System](https://atlassian.design/) — design guidelines and components.
 
 ## Fonts and Typography
+
+- 🆓 [Bunny Fonts](https://fonts.bunny.net/) — privacy-focused web font library and an alternative to Google Fonts.
+- 🆓 [Open Foundry](https://open-foundry.com/) — curated directory showcasing open-source typefaces and independent font creators.
 
 - 🆓 [Google Fonts](https://fonts.google.com/) — open-source font families and variable fonts.
 - 🆓 [Fontshare](https://www.fontshare.com/) — fonts curated by the Indian Type Foundry.
@@ -168,6 +173,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 ## Icons and Illustrations
 
 ### Icons
+
+- 🆓 [Bootstrap Icons](https://icons.getbootstrap.com/) — open-source SVG icon library with downloadable icons, icon fonts, and sprite support.
 
 - 🆓 [Lucide](https://lucide.dev/) — consistent open-source icon library.
 - 🆓 [Phosphor Icons](https://phosphoricons.com/) — flexible icon family.
@@ -226,6 +233,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### 3D, Audio and Other Assets
 
+- 🆓 [Quaternius](https://quaternius.com/) — collection of free 3D models, characters, environments, and game assets.
+
 - 🆓 [Poly Haven](https://polyhaven.com/) — CC0 HDRIs, textures, and 3D models.
 - 🆓 [ambientCG](https://ambientcg.com/) — public-domain PBR materials and textures.
 - 💎 [Sketchfab](https://sketchfab.com/) — discover and publish 3D models; check individual licenses.
@@ -233,6 +242,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Google 3D and AR](https://developers.google.com/ar) — AR development resources.
 
 ## Mockups and Presentation
+
+- 🆓 [Device Shots](https://deviceshots.com/) — browser-based device mockup generator for showcasing app and website screenshots.
 
 - ⚪ [Mr.Mockup](https://mrmockup.com/) — realistic product and branding mockups.
 - 💎 [Shots](https://shots.so/) — create polished device mockups.
@@ -262,6 +273,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ## Branding and Identity
 
+- 🆓 [Logoipsum](https://logoipsum.com/) — collection of placeholder logos for branding concepts, presentations, and design mockups.
+
 - 🆓 [Brand New](https://www.underconsideration.com/brandnew/) — reviews and commentary on identity redesigns and brand work.
 - 🆓 [BP&O](https://bpando.org/) — branding, packaging, and visual identity inspiration.
 - 🆓 [Logo Design Love](https://www.logodesignlove.com/) — logo design and visual identity stories.
@@ -269,6 +282,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Brand Guidelines](https://brandguide.tumblr.com/) — examples and references for visual identity guidelines.
 
 ## UX Research and Testing
+
+- 🆓 [Quant-UX](https://quant-ux.com/) — open-source platform for interactive prototyping, usability testing, analytics, and user research.
 
 - 💎 [Maze](https://maze.co/) — remote usability testing and product research.
 - 💎 [Lyssna](https://www.lyssna.com/) — user research and quick usability tests, including first-click and prototype testing.
@@ -289,6 +304,9 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 💎 [Specify](https://specifyapp.com/) — automate the delivery of design tokens and brand assets to code.
 
 ## Patterns, Textures and Backgrounds
+
+- 🆓 [fffuel](https://www.fffuel.co/) — collection of SVG generators for gradients, patterns, textures, shapes, and backgrounds.
+- 🆓 [Blobmaker](https://www.blobmaker.app/) — generator for creating custom organic SVG blob shapes.
 
 - 🆓 [Hero Patterns](https://heropatterns.com/) — repeatable SVG background patterns.
 - 🆓 [BGJar](https://bgjar.com/) — customizable SVG backgrounds.
