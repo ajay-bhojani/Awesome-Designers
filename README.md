@@ -69,33 +69,33 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### UI/UX and Interface Design
 
-- 💎 [Figma](https://www.figma.com/) — collaborative interface design, prototyping, and design systems.
 - 🆓 [Penpot](https://penpot.app/) — open-source design and prototyping platform.
-- 💳 [Sketch](https://www.sketch.com/) — interface design toolkit for macOS.
+- 💎 [Figma](https://www.figma.com/) — collaborative interface design, prototyping, and design systems.
 - 💎 [Framer](https://www.framer.com/) — visual website design and publishing.
 - 💎 [Webflow](https://webflow.com/) — visual website development platform.
 - 💎 [Lunacy](https://icons8.com/lunacy) — graphic and interface design application.
+- 💳 [Sketch](https://www.sketch.com/) — interface design toolkit for macOS.
 - 💳 [UXPin](https://www.uxpin.com/) — interactive prototyping with design systems.
 - 💳 [Axure RP](https://www.axure.com/) — wireframing and advanced prototyping.
 
 ### Graphic Design and Image Editing
 
+- 🆓 [Affinity](https://affinity.studio/) — professional creative tools for image editing, vector design, and layout.
+- 🆓 [GIMP](https://www.gimp.org/) — free, open-source image editor.
+- 🆓 [Krita](https://krita.org/) — open-source digital painting application.
+- 💎 [Canva](https://www.canva.com/) — browser-based graphic design and content creation.
+- 💎 [Photopea](https://www.photopea.com/) — browser-based image editor with PSD support.
+- 💎 [Pixlr](https://pixlr.com/) — online photo editing and design tools.
 - 💳 [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) — professional raster image editing and compositing.
 - 💳 [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) — vector graphics, logos, and illustration.
 - 💳 [Adobe InDesign](https://www.adobe.com/products/indesign.html) — page layout and publishing.
-- 🆓 [Affinity](https://affinity.studio/) — professional creative tools for image editing, vector design, and layout.
-- 💎 [Canva](https://www.canva.com/) — browser-based graphic design and content creation.
-- 💎 [Photopea](https://www.photopea.com/) — browser-based image editor with PSD support.
-- 🆓 [GIMP](https://www.gimp.org/) — free, open-source image editor.
-- 🆓 [Krita](https://krita.org/) — open-source digital painting application.
-- 💎 [Pixlr](https://pixlr.com/) — online photo editing and design tools.
 
 ### Illustration and Vector Design
 
 - 🆓 [Inkscape](https://inkscape.org/) — open-source vector graphics editor.
-- 💳 [CorelDRAW](https://www.coreldraw.com/) — vector illustration and page layout.
 - 💎 [Linearity](https://www.linearity.io/) — vector design and illustration tools.
 - 💎 [Vectr](https://vectr.com/) — accessible vector graphics editor.
+- 💳 [CorelDRAW](https://www.coreldraw.com/) — vector illustration and page layout.
 - 💳 [Boxy SVG](https://boxy-svg.com/) — SVG editing application.
 
 ### 3D and Motion Design
@@ -108,10 +108,10 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Figma Community](https://www.figma.com/community) — plugins, widgets, UI kits, templates, and community files.
 - 🆓 [Figma Learn](https://help.figma.com/hc/en-us) — official guides and documentation.
 - 🆓 [Figma for Education](https://www.figma.com/education/) — education program and learning resources.
+- 🆓 [Design System Checklist](https://www.designsystemchecklist.com/) — checklist for building and maintaining design systems.
+- 💎 [Flowbite](https://flowbite.com/figma/) — Figma resources for the Flowbite design system.
 - ⚪ [UI Prep](https://www.uiprep.com/) — UI design resources and systems.
 - 💳 [Untitled UI](https://www.untitledui.com/) — UI kit and design system resources.
-- 💎 [Flowbite](https://flowbite.com/figma/) — Figma resources for the Flowbite design system.
-- 🆓 [Design System Checklist](https://www.designsystemchecklist.com/) — checklist for building and maintaining design systems.
 
 ### Figma Plugins
 
@@ -124,28 +124,28 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 ## Adobe Photoshop Resources
 
 - 🆓 [Adobe Learn: Photoshop](https://www.adobe.com/learn/photoshop) — official tutorials and learning paths.
-- 💳 [Adobe Stock](https://stock.adobe.com/) — stock photos, graphics, video, and templates.
-- 💳 [Adobe Fonts](https://fonts.adobe.com/) — font library for creative projects.
 - 🆓 [Photoshop Tutorials](https://helpx.adobe.com/photoshop/tutorials.html) — official Photoshop tutorials.
 - 🆓 [PSD Repo](https://psdrepo.com/) — curated Photoshop resources and PSD files.
-- ⚪ [Mockup World](https://www.mockupworld.co/) — free and premium mockup downloads.
 - 💎 [Brusheezy](https://www.brusheezy.com/) — Photoshop brushes, patterns, textures, and PSDs.
 - 💎 [DeviantArt](https://www.deviantart.com/) — community-created brushes, actions, and visual assets.
+- ⚪ [Mockup World](https://www.mockupworld.co/) — free and premium mockup downloads.
+- 💳 [Adobe Stock](https://stock.adobe.com/) — stock photos, graphics, video, and templates.
+- 💳 [Adobe Fonts](https://fonts.adobe.com/) — font library for creative projects.
 
 ## UI Kits, Templates and Design Systems
 
 - 🆓 [Uiverse](https://uiverse.io/) — community-built collection of UI elements and CSS components for web projects.
-- 💳 [UI8](https://ui8.net/) — curated UI kits, templates, and creative assets.
-- 💳 [LS Graphics](https://www.ls.graphics/) — mockups, UI kits, and design resources.
 - 🆓 [Freebiesbug](https://freebiesbug.com/) — free design resources and code snippets.
 - 🆓 [UIGarage](https://uigarage.net/) — UI design inspiration and patterns.
 - 🆓 [SaaSFrame](https://www.saasframe.io/) — SaaS interface inspiration and examples.
 - 🆓 [Refero](https://refero.design/) — curated web and app interface references.
-- 💎 [Flowbite](https://flowbite.com/) — UI components and design resources.
 - 🆓 [shadcn/ui](https://ui.shadcn.com/) — accessible, customizable interface components.
 - 🆓 [Material Design](https://m3.material.io/) — Google's design system and guidelines.
 - 🆓 [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) — Apple's interface design guidance.
 - 🆓 [Atlassian Design System](https://atlassian.design/) — design guidelines and components.
+- 💎 [Flowbite](https://flowbite.com/) — UI components and design resources.
+- 💳 [UI8](https://ui8.net/) — curated UI kits, templates, and creative assets.
+- 💳 [LS Graphics](https://www.ls.graphics/) — mockups, UI kits, and design resources.
 
 ## Fonts and Typography
 
@@ -154,7 +154,6 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Google Fonts](https://fonts.google.com/) — open-source font families and variable fonts.
 - 🆓 [Fontshare](https://www.fontshare.com/) — fonts curated by the Indian Type Foundry.
 - 🆓 [Font Squirrel](https://www.fontsquirrel.com/) — hand-picked fonts with licensing information.
-- ⚪ [DaFont](https://www.dafont.com/) — community font directory; check each font's license.
 - 🆓 [Fontesk](https://fontesk.com/) — free fonts and typography resources.
 - 🆓 [Velvetyne](https://velvetyne.fr/) — open-source type foundry.
 - 🆓 [The League of Moveable Type](https://www.theleagueofmoveabletype.com/) — open-source fonts.
@@ -163,10 +162,11 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Fonts In Use](https://fontsinuse.com/) — real-world typography archive.
 - 🆓 [Free Bubble Letters](https://freebubbleletters.org/) — Lay out rounded lettering for banners and stencils, then export a multi-page PDF or a single-page PNG.
 - 🆓 [WhatTheFont](https://www.myfonts.com/pages/whatthefont) — identify fonts from images.
-- 💎 [Fontjoy](https://fontjoy.com/) — generate and explore font pairings.
 - 🆓 [Typescale](https://typescale.com/) — preview and tune typographic scales.
 - 🆓 [UNCUT](https://uncut.wtf/) — curated catalogue of contemporary typefaces.
 - 🆓 [Collletttivo](https://collletttivo.it/) — independent type foundry sharing open-source typefaces.
+- 💎 [Fontjoy](https://fontjoy.com/) — generate and explore font pairings.
+- ⚪ [DaFont](https://www.dafont.com/) — community font directory; check each font's license.
 
 ## Icons and Illustrations
 
@@ -180,29 +180,29 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Iconoir](https://iconoir.com/) — open-source icon library.
 - 🆓 [Material Symbols](https://fonts.google.com/icons) — Google's icon set.
 - 🆓 [Iconify](https://iconify.design/) — unified search across many icon sets.
-- 💎 [The Noun Project](https://thenounproject.com/) — searchable symbol and icon library.
-- 💎 [Flaticon](https://www.flaticon.com/) — icons and stickers; attribution may be required.
-- 💎 [Icons8](https://icons8.com/) — icons, illustrations, and creative assets.
 - 🆓 [Remix Icon](https://remixicon.com/) — open-source icon set with a consistent visual style.
 - 🆓 [OpenMoji](https://openmoji.org/) — open-source emoji and symbol collection.
 - 🆓 [SVG Repo](https://www.svgrepo.com/) — searchable collection of SVG vectors and icons; check each asset's license.
 - 🆓 [Iconmonstr](https://iconmonstr.com/) — simple icon collection for personal and commercial projects.
+- 💎 [The Noun Project](https://thenounproject.com/) — searchable symbol and icon library.
+- 💎 [Flaticon](https://www.flaticon.com/) — icons and stickers; attribution may be required.
+- 💎 [Icons8](https://icons8.com/) — icons, illustrations, and creative assets.
 - 💎 [IconScout](https://iconscout.com/) — icons, illustrations, 3D assets, and Lottie animations.
 
 ### Illustrations
 
 - 🆓 [unDraw](https://undraw.co/illustrations) — customizable open-source illustrations.
-- 💎 [Storyset](https://storyset.com/) — customizable illustrations and animations.
-- 💎 [ManyPixels Gallery](https://www.manypixels.co/gallery) — downloadable illustration gallery.
-- 💎 [DrawKit](https://www.drawkit.com/) — illustrations, icons, and creative assets.
 - 🆓 [Open Doodles](https://www.opendoodles.com/) — open-source doodle illustrations.
 - 🆓 [IRA Design](https://iradesign.io/) — customizable gradient illustrations.
 - 🆓 [Humaaans](https://www.humaaans.com/) — mix-and-match people illustrations.
 - 🆓 [Open Peeps](https://www.openpeeps.com/) — hand-drawn illustration library.
-- 💎 [Blush](https://blush.design/) — customizable illustration collections.
 - 🆓 [Absurd Design](https://absurd.design/) — surreal illustrations for creative projects.
 - 🆓 [SVG Doodles](https://www.svgdoodles.com/) — editable SVG doodles and decorative elements.
 - 🆓 [coolshapes](https://coolshap.es/) — abstract shapes and decorative graphics.
+- 💎 [Storyset](https://storyset.com/) — customizable illustrations and animations.
+- 💎 [ManyPixels Gallery](https://www.manypixels.co/gallery) — downloadable illustration gallery.
+- 💎 [DrawKit](https://www.drawkit.com/) — illustrations, icons, and creative assets.
+- 💎 [Blush](https://blush.design/) — customizable illustration collections.
 - 💳 [MapSVG](https://mapsvg.com/) — customizable vector maps for design and web projects.
 
 ## Photos, Videos and Stock Assets
@@ -210,16 +210,16 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 ### Photos
 
 - 🆓 [Unsplash](https://unsplash.com/) — high-quality photography.
-- 💎 [Pexels](https://www.pexels.com/) — free stock photos and videos.
-- 💎 [Pixabay](https://pixabay.com/) — photos, illustrations, vectors, and video.
 - 🆓 [Burst by Shopify](https://burst.shopify.com/) — stock photography for business projects.
 - 🆓 [Kaboompics](https://kaboompics.com/) — lifestyle and editorial stock photography.
 - 🆓 [StockSnap](https://stocksnap.io/) — searchable stock photo library.
 - 🆓 [Reshot](https://www.reshot.com/) — handpicked icons, illustrations, and photos.
-- 💎 [FoodiesFeed](https://www.foodiesfeed.com/) — food photography for editorial, web, and marketing designs.
 - 🆓 [Gratisography](https://gratisography.com/) — distinctive, playful stock photography.
-- 💎 [Picjumbo](https://picjumbo.com/) — stock photos and backgrounds for creative projects.
 - 🆓 [Magdeleine](https://magdeleine.co/) — curated photography with searchable categories and color filters.
+- 💎 [Pexels](https://www.pexels.com/) — free stock photos and videos.
+- 💎 [Pixabay](https://pixabay.com/) — photos, illustrations, vectors, and video.
+- 💎 [FoodiesFeed](https://www.foodiesfeed.com/) — food photography for editorial, web, and marketing designs.
+- 💎 [Picjumbo](https://picjumbo.com/) — stock photos and backgrounds for creative projects.
 
 ### Videos
 
@@ -233,38 +233,38 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Quaternius](https://quaternius.com/) — collection of free 3D models, characters, environments, and game assets.
 - 🆓 [Poly Haven](https://polyhaven.com/) — CC0 HDRIs, textures, and 3D models.
 - 🆓 [ambientCG](https://ambientcg.com/) — public-domain PBR materials and textures.
+- 🆓 [Google 3D and AR](https://developers.google.com/ar) — AR development resources.
 - 💎 [Sketchfab](https://sketchfab.com/) — discover and publish 3D models; check individual licenses.
 - 💎 [Freesound](https://freesound.org/) — community sound library with varied Creative Commons licenses.
-- 🆓 [Google 3D and AR](https://developers.google.com/ar) — AR development resources.
 
 ## Mockups and Presentation
 
 - 🆓 [Device Shots](https://deviceshots.com/) — browser-based device mockup generator for showcasing app and website screenshots.
-- ⚪ [Mr.Mockup](https://mrmockup.com/) — realistic product and branding mockups.
+- 🆓 [GraphicBurger](https://graphicburger.com/) — design freebies including mockups, UI kits, and graphic assets.
 - 💎 [Shots](https://shots.so/) — create polished device mockups.
 - 💎 [Smartmockups](https://smartmockups.com/) — browser-based mockup generator.
+- 💎 [Pixelbuddha](https://pixelbuddha.net/) — curated free and premium design resources.
+- ⚪ [Mr.Mockup](https://mrmockup.com/) — realistic product and branding mockups.
+- ⚪ [Unblast](https://unblast.com/) — curated mockups, fonts, icons, templates, and graphic assets.
 - 💳 [Mockuuups Studio](https://mockuuups.studio/) — device and product mockup generator.
 - 💳 [Previewed](https://previewed.app/) — 3D mockups for app and product visuals.
 - 💳 [Rotato](https://rotato.app/) — 3D device mockups and animations.
 - 💳 [Placeit](https://placeit.net/) — mockups, logos, and marketing templates.
-- ⚪ [Unblast](https://unblast.com/) — curated mockups, fonts, icons, templates, and graphic assets.
-- 🆓 [GraphicBurger](https://graphicburger.com/) — design freebies including mockups, UI kits, and graphic assets.
-- 💎 [Pixelbuddha](https://pixelbuddha.net/) — curated free and premium design resources.
 - 💳 [Design Bundles](https://designbundles.net/) — fonts, graphics, templates, and craft design assets.
 
 ## Colors and Gradients
 
-- 💎 [Coolors](https://coolors.co/) — generate and explore color palettes.
-- 💎 [Adobe Color](https://color.adobe.com/) — color wheel, themes, and accessibility tools.
 - 🆓 [Color Hunt](https://colorhunt.co/) — curated color palettes.
 - 🆓 [Happy Hues](https://www.happyhues.co/) — palette inspiration shown in UI examples.
-- 💎 [Realtime Colors](https://www.realtimecolors.com/) — preview color and typography combinations.
-- 💎 [Huetone](https://huetone.ardov.me/) — build accessible color systems.
 - 🆓 [WebGradients](https://webgradients.com/) — gradient collection.
 - 🆓 [uiGradients](https://uigradients.com/) — gradient inspiration.
 - 🆓 [Gradient Hunt](https://gradienthunt.com/) — gradient palettes.
 - 🆓 [Color.review](https://color.review/) — accessible color combinations.
 - 🆓 [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) — check WCAG 2.1/2.2 title contrast over semi-transparent scrims, preview 6 social safe-zone crops, and copy zero-CLS HTML5 poster markup in the browser.
+- 💎 [Coolors](https://coolors.co/) — generate and explore color palettes.
+- 💎 [Adobe Color](https://color.adobe.com/) — color wheel, themes, and accessibility tools.
+- 💎 [Realtime Colors](https://www.realtimecolors.com/) — preview color and typography combinations.
+- 💎 [Huetone](https://huetone.ardov.me/) — build accessible color systems.
 
 ## Branding and Identity
 
@@ -272,8 +272,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Brand New](https://www.underconsideration.com/brandnew/) — reviews and commentary on identity redesigns and brand work.
 - 🆓 [BP&O](https://bpando.org/) — branding, packaging, and visual identity inspiration.
 - 🆓 [Logo Design Love](https://www.logodesignlove.com/) — logo design and visual identity stories.
-- 💎 [Brandfetch](https://brandfetch.com/) — discover brand logos, colors, and identity assets.
 - 🆓 [Brand Guidelines](https://brandguide.tumblr.com/) — examples and references for visual identity guidelines.
+- 💎 [Brandfetch](https://brandfetch.com/) — discover brand logos, colors, and identity assets.
 
 ## UX Research and Testing
 
@@ -288,8 +288,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ## Design Systems and Developer Handoff
 
-- 💎 [Zeplin](https://zeplin.io/) — share design specs, assets, and implementation guidance with developers.
 - 🆓 [Storybook](https://storybook.js.org/) — develop, test, and document UI components independently.
+- 💎 [Zeplin](https://zeplin.io/) — share design specs, assets, and implementation guidance with developers.
 - 💎 [Chromatic](https://www.chromatic.com/) — review UI changes and run visual tests with Storybook.
 - 💎 [zeroheight](https://zeroheight.com/) — publish and maintain living design system documentation.
 - 💎 [Supernova](https://www.supernova.io/) — connect design systems, documentation, tokens, and code delivery.
@@ -302,44 +302,44 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Blobmaker](https://www.blobmaker.app/) — generator for creating custom organic SVG blob shapes.
 - 🆓 [Hero Patterns](https://heropatterns.com/) — repeatable SVG background patterns.
 - 🆓 [BGJar](https://bgjar.com/) — customizable SVG backgrounds.
-- 💎 [Haikei](https://haikei.app/) — generate SVG shapes and backgrounds.
-- 💎 [PatternPad](https://patternpad.com/) — create repeating patterns.
 - 🆓 [Subtle Patterns](https://www.toptal.com/designers/subtlepatterns/) — subtle background textures.
 - 🆓 [Transparent Textures](https://www.transparenttextures.com/) — transparent repeating textures.
 - 🆓 [Cool Backgrounds](https://coolbackgrounds.io/) — generated background artwork.
+- 💎 [Haikei](https://haikei.app/) — generate SVG shapes and backgrounds.
+- 💎 [PatternPad](https://patternpad.com/) — create repeating patterns.
 
 ## Inspiration and Portfolios
 
-- 💎 [Behance](https://www.behance.net/) — creative portfolios and case studies.
-- 💎 [Dribbble](https://dribbble.com/) — design work and creative inspiration.
 - 🆓 [Awwwards](https://www.awwwards.com/) — recognized web design and digital experience work.
 - 🆓 [Godly](https://godly.website/) — curated web design inspiration.
 - 🆓 [SiteInspire](https://www.siteinspire.com/) — website design gallery.
 - 🆓 [Minimal Gallery](https://minimal.gallery/) — curated minimal website inspiration.
 - 🆓 [Httpster](https://httpster.net/) — contemporary website inspiration.
+- 🆓 [Designspiration](https://www.designspiration.com/) — visual inspiration discovery.
+- 🆓 [Design Details](https://designdetails.io/) — hand-picked real website designs with full-page captures, sections, motion recordings and measured fonts and colours.
+- 💎 [Behance](https://www.behance.net/) — creative portfolios and case studies.
+- 💎 [Dribbble](https://dribbble.com/) — design work and creative inspiration.
 - 💎 [Land-book](https://land-book.com/) — landing page and website inspiration.
-- 💳 [Mobbin](https://mobbin.com/) — mobile and web product design references.
-- 💳 [Page Flows](https://pageflows.com/) — user flow and interaction references.
 - 💎 [Pinterest](https://www.pinterest.com/) — visual discovery and moodboards.
 - 💎 [Are.na](https://www.are.na/) — collect and organize visual research.
-- 🆓 [Designspiration](https://www.designspiration.com/) — visual inspiration discovery.
 - ⚪ [Museo](https://museo.app/) — visual discovery and inspiration for creative projects.
-- 🆓 [Design Details](https://designdetails.io/) — hand-picked real website designs with full-page captures, sections, motion recordings and measured fonts and colours.
+- 💳 [Mobbin](https://mobbin.com/) — mobile and web product design references.
+- 💳 [Page Flows](https://pageflows.com/) — user flow and interaction references.
 
 ### Design Resource Directories
 
-- ⚪ [10015 Tools](https://10015.io/) — collection of small browser-based tools for design, development, productivity, and everyday tasks.
 - 🆓 [All the Free Stock](https://allthefreestock.com/) — directory of free stock photos, videos, music, and other creative assets.
-- ⚪ [Makerbook](https://makerbook.weebly.com/) — curated directory of tools and resources for designers and makers.
 - 🆓 [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) — community-maintained list of design tools, resources, and services.
 - 🆓 [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources) — curated list of stock photography, video, audio, and asset libraries.
 - 🆓 [TOOOLS.design](https://www.toools.design/) — hand-picked directory of design, UX, AI, typography, inspiration, and productivity tools.
 - 🆓 [UI Goodies](https://uigoodies.com/) — directory of UI design resources, tools, and references.
 - 🆓 [Fountn](https://fountn.design/) — curated design resources covering UI, visual design, templates, learning, and careers.
-- ⚪ [Lapa Ninja — Learn](https://www.lapa.ninja/learn/) — web design lessons, resources, and practical inspiration.
-- ⚪ [The Design System Guide](https://thedesignsystem.guide/resources) — resources and references for creating and maintaining design systems.
 - 🆓 [Footer](https://www.footer.design/) — curated gallery of website footer designs and patterns.
 - 🆓 [404s](https://www.404s.design/) — gallery of creative 404 error-page designs.
+- ⚪ [10015 Tools](https://10015.io/) — collection of small browser-based tools for design, development, productivity, and everyday tasks.
+- ⚪ [Makerbook](https://makerbook.weebly.com/) — curated directory of tools and resources for designers and makers.
+- ⚪ [Lapa Ninja — Learn](https://www.lapa.ninja/learn/) — web design lessons, resources, and practical inspiration.
+- ⚪ [The Design System Guide](https://thedesignsystem.guide/resources) — resources and references for creating and maintaining design systems.
 - ⚪ [60fps](https://60fps.design/) — mobile and web interface animation references.
 - ⚪ [Mockupful](https://mockupful.com/) — curated mockup resources for presenting design work.
 - ⚪ [Mockup Ceacle](https://mockup.ceacle.com/) — mockup library and presentation resources.
@@ -353,51 +353,51 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [Every Single Frame](https://www.everysingleframe.com/) — curated examples of visual storytelling and cinematography.
 - 🆓 [Eyecandy](https://eyecannndy.com/) — curated visual references from film, advertising, motion, and creative direction.
 - 🆓 [Film Grab](https://film-grab.com/) — searchable archive of stills from films.
-- 💳 [Frame Set](https://frameset.app/stills) — curated frames from commercials, films, and music videos.
 - 🆓 [Screen Musings](https://screenmusings.org/) — film stills and visual references for cinematography and production design.
 - 🆓 [Shot Cafe](https://shot.cafe/) — visual reference library of film and television shots.
-- ⚪ [Stash](https://www.stashmedia.tv/) — motion design, animation, and visual effects showcase and publication.
-- ⚪ [Motion Plus Design](https://motion-plus-design.com/watch/talks) — talks and presentations from motion design artists and studios.
 - 🆓 [Creative Codex](https://www.creativecodex.co/) — explanations and definitions of motion design terminology.
 - 🆓 [Brands in Motion](https://www.brandsinmotion.xyz/) — showcase of animated brand identities and motion systems.
 - 🆓 [Chunk Resources](https://www.chunkmotion.design/resources) — curated motion design, animation, and VFX resources.
 - 🆓 [Sick Boat](https://sickboat.com/pages/the-ultimate-directory-of-filmmaking-resources) — directory of filmmaking tools, resources, and references.
 - 🆓 [SaaS Explainer Videos](https://saasexplainervideos.com/) — collection of SaaS product videos and motion design examples.
-- ⚪ [Vidclue](https://vidclue.com/) — short-form video ideas and creative prompts for content makers.
 - 🆓 [Thumbnail Examples](https://thumbnailexamples.com/) — examples and inspiration for video thumbnail design.
+- ⚪ [Stash](https://www.stashmedia.tv/) — motion design, animation, and visual effects showcase and publication.
+- ⚪ [Motion Plus Design](https://motion-plus-design.com/watch/talks) — talks and presentations from motion design artists and studios.
+- ⚪ [Vidclue](https://vidclue.com/) — short-form video ideas and creative prompts for content makers.
+- 💳 [Frame Set](https://frameset.app/stills) — curated frames from commercials, films, and music videos.
 
 ## Wireframing, Prototyping and Collaboration
 
+- 🆓 [tldraw](https://www.tldraw.com/) — collaborative infinite canvas.
+- 🆓 [Excalidraw](https://excalidraw.com/) — virtual whiteboard with a hand-drawn style.
 - 💎 [FigJam](https://www.figma.com/figjam/) — collaborative whiteboarding.
 - 💎 [Miro](https://miro.com/) — online collaborative whiteboard.
 - 💎 [Whimsical](https://whimsical.com/) — flowcharts, wireframes, and diagrams.
-- 🆓 [tldraw](https://www.tldraw.com/) — collaborative infinite canvas.
-- 💳 [Balsamiq](https://balsamiq.com/) — low-fidelity wireframing.
-- 🆓 [Excalidraw](https://excalidraw.com/) — virtual whiteboard with a hand-drawn style.
 - 💎 [Milanote](https://milanote.com/) — visual workspace for creative projects.
-- 💳 [ProtoPie](https://www.protopie.io/) — high-fidelity interactive prototyping.
 - 💎 [Marvel](https://marvelapp.com/) — design, prototype, and collaboration platform.
+- 💳 [Balsamiq](https://balsamiq.com/) — low-fidelity wireframing.
+- 💳 [ProtoPie](https://www.protopie.io/) — high-fidelity interactive prototyping.
 
 
 ## AI Tools for Designers
 
 AI features change quickly, and some products are bundled into larger subscriptions. Check the current plan, output rights, and data-use terms before relying on them in client work.
 
+- 🆓 [Stable Diffusion](https://stability.ai/) — image-generation models and related creative tools.
 - 💎 [Adobe Firefly](https://www.adobe.com/products/firefly.html) — generate and edit images and other creative assets within Adobe's ecosystem.
 - 💎 [ChatGPT](https://chatgpt.com/) — help with ideation, copy, research, and creative workflows.
 - 💎 [Ideogram](https://ideogram.ai/) — generate images with a focus on typography and text rendering.
 - 💎 [Krea](https://www.krea.ai/) — real-time visual generation, enhancement, and creative exploration.
-- 💳 [Midjourney](https://www.midjourney.com/) — generate visual concepts and image variations.
 - 💎 [Recraft](https://www.recraft.ai/) — generate and edit illustrations, icons, and brand-oriented visuals.
-- 🆓 [Stable Diffusion](https://stability.ai/) — image-generation models and related creative tools.
 - 💎 [Uizard](https://uizard.io/) — turn ideas and rough inputs into interface concepts and prototypes.
-- 💳 [Visual Electric](https://visualelectric.com/) — AI-assisted image generation and visual exploration.
 - 💎 [Magic Loops](https://magicloops.dev/) — build AI-powered apps and automations with reusable workflows.
 - 💎 [Cartwheel](https://getcartwheel.com/) — generate and edit human motion for animation, film, games, and creative production.
 - 💎 [Skybox AI](https://skybox.blockadelabs.com/) — generate immersive 360-degree environments from text prompts.
 - 💎 [Glif](https://glif.app/glifs) — create and share AI-powered image, video, and creative workflows.
 - 💎 [Lovart](https://www.lovart.ai/) — AI design agent for generating visual concepts and branded creative assets.
 - ⚪ [AnyCrawl](https://anycrawl.dev/) — open-source web crawler and extraction tools for preparing website content for AI workflows.
+- 💳 [Midjourney](https://www.midjourney.com/) — generate visual concepts and image variations.
+- 💳 [Visual Electric](https://visualelectric.com/) — AI-assisted image generation and visual exploration.
 
 ### AI Tool Directories and Creative Workflows
 
@@ -405,15 +405,15 @@ AI features change quickly, and some products are bundled into larger subscripti
 - 🆓 [Futurepedia](https://www.futurepedia.io/ai-tools) — searchable directory of AI tools across creative and productivity categories.
 - 🆓 [There's An AI For That](https://theresanaiforthat.com/) — discover AI tools by task and use case.
 - 🆓 [Dezi](https://dezi.gallery/ai-resource) — curated AI resources for designers and visual creators.
-- 💎 [Google AI Studio](https://aistudio.google.com/) — experiment with Google's generative AI models and build prompt-based prototypes.
 - 🆓 [Google Labs](https://labs.google/) — explore experimental AI products and creative tools from Google.
 - 🆓 [Hugging Face Spaces](https://huggingface.co/spaces) — try community-built AI demos, image tools, and creative workflows.
 - 🆓 [ComfyUI](https://www.comfy.org/) — node-based interface for building and managing generative AI workflows.
+- 🆓 [Langflow](https://www.langflow.org/) — visual builder for creating and experimenting with AI workflows.
+- 🆓 [Google Opal](https://opal.withgoogle.com/) — build lightweight AI-powered mini-apps using natural language.
+- 💎 [Google AI Studio](https://aistudio.google.com/) — experiment with Google's generative AI models and build prompt-based prototypes.
 - 💎 [Freepik Spaces](https://www.freepik.com/spaces) — visual workspace for connecting creative assets and AI tools.
 - 💎 [Flora](https://www.florafauna.ai/) — collaborative canvas for visual and generative workflows.
 - 💎 [Weavy](https://www.weavy.ai/) — visual workspace for building AI-powered creative workflows.
-- 🆓 [Langflow](https://www.langflow.org/) — visual builder for creating and experimenting with AI workflows.
-- 🆓 [Google Opal](https://opal.withgoogle.com/) — build lightweight AI-powered mini-apps using natural language.
 
 ### Local and Open-Source AI
 
@@ -422,8 +422,8 @@ AI features change quickly, and some products are bundled into larger subscripti
 - 🆓 [Jan](https://jan.ai/) — open-source desktop app for running AI models locally.
 - 🆓 [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) — manage local generative image tools and model installations.
 - 🆓 [Pinokio](https://pinokio.computer/) — install and run community-built AI applications locally.
-- 💎 [Msty](https://msty.app/) — desktop workspace for working with local and online AI models.
 - 🆓 [Papeg.ai](https://papeg.ai/) — browser-based AI workspace with local and offline model options.
+- 💎 [Msty](https://msty.app/) — desktop workspace for working with local and online AI models.
 
 
 
@@ -451,10 +451,10 @@ These services provide free access to at least some of their listed material. �
 
 ## Print and Packaging Design
 
-- 💳 [Esko](https://www.esko.com/) — packaging prepress, structural design, and production workflows.
-- 💎 [Pacdora](https://www.pacdora.com/) — packaging dielines, 3D mockups, and product presentation.
 - 🆓 [The Dieline](https://thedieline.com/) — packaging design projects, interviews, and industry inspiration.
 - 🆓 [Packaging of the World](https://packagingoftheworld.com/) — packaging design gallery and case studies.
+- 💎 [Pacdora](https://www.pacdora.com/) — packaging dielines, 3D mockups, and product presentation.
+- 💳 [Esko](https://www.esko.com/) — packaging prepress, structural design, and production workflows.
 - 💳 [Boxshot](https://boxshot.com/) — create 3D packaging and product visualizations.
 
 ## Presentation Design
@@ -472,35 +472,35 @@ These services provide free access to at least some of their listed material. �
 ### Architecture, 3D Models and Technical Resources
 
 - 🆓 [Agora Community](https://agora.community/assets) — community-shared assets and resources for 3D and digital creation.
-- ⚪ [Food4Rhino](https://www.food4rhino.com/) — plugins, scripts, and resources for Rhino and Grasshopper.
 - 🆓 [Grasshopper Docs](https://grasshopperdocs.com/) — documentation and resources for parametric design workflows.
 - 🆓 [Ladybug Tools](https://www.ladybug.tools/) — environmental analysis tools for architects and designers.
 - 🆓 [RetopoFlow](https://github.com/CGCookie/retopoflow) — open-source retopology toolkit for Blender.
-- ⚪ [SketchUp Extension Warehouse](https://extensions.sketchup.com/) — official library of SketchUp extensions.
 - 🆓 [SketchUp Resources](https://mastersketchup.com/resources/) — tutorials, tools, and resources for SketchUp users.
-- ⚪ [PureRef](https://www.pureref.com/) — reference-board application for collecting and arranging visual material.
 - 🆓 [Dimensions.com](https://www.dimensions.com/) — dimensioned drawings and 3D models of everyday objects, furniture, and spaces.
-- ⚪ [MrCutout](https://www.mrcutout.com/) — architectural visualization cutouts, including people, trees, and animals.
-- 💎 [Textures.com](https://www.textures.com/) — 3D materials, scanned surfaces, models, and HDRIs with a limited free allowance.
-- 💎 [Adobe Substance 3D Assets](https://substance3d.adobe.com/assets/allassets?free=true) — community-shared materials, models, decals, and other 3D assets alongside subscription content.
 - 🆓 [NASA 3D Resources](https://science.nasa.gov/3d-resources/) — downloadable NASA 3D models, textures, and visualizations.
-- ⚪ [MorphoSource](https://www.morphosource.org/) — research repository for 3D biological and anthropological specimens.
-- ⚪ [Connecter](https://www.designconnected.com/connecter/) — organize, browse, and manage 3D assets and project libraries.
 - 🆓 [SculptGL](https://stephaneginier.com/sculptgl/) — browser-based digital sculpting application.
 - 🆓 [GameDev Nexus](https://gamedevnexus.com/resources/assets) — directory of game development assets and resource libraries.
+- 🆓 [Material Archiv](https://materialarchiv.ch/) — curated material knowledge and reference collections for architecture and design.
+- 💎 [Textures.com](https://www.textures.com/) — 3D materials, scanned surfaces, models, and HDRIs with a limited free allowance.
+- 💎 [Adobe Substance 3D Assets](https://substance3d.adobe.com/assets/allassets?free=true) — community-shared materials, models, decals, and other 3D assets alongside subscription content.
+- ⚪ [Food4Rhino](https://www.food4rhino.com/) — plugins, scripts, and resources for Rhino and Grasshopper.
+- ⚪ [SketchUp Extension Warehouse](https://extensions.sketchup.com/) — official library of SketchUp extensions.
+- ⚪ [PureRef](https://www.pureref.com/) — reference-board application for collecting and arranging visual material.
+- ⚪ [MrCutout](https://www.mrcutout.com/) — architectural visualization cutouts, including people, trees, and animals.
+- ⚪ [MorphoSource](https://www.morphosource.org/) — research repository for 3D biological and anthropological specimens.
+- ⚪ [Connecter](https://www.designconnected.com/connecter/) — organize, browse, and manage 3D assets and project libraries.
 - ⚪ [BeeRef](https://beeref.org/) — lightweight reference-board tool for collecting visual material.
 - ⚪ [References.Design](https://references.design/) — curated visual references for designers.
 - ⚪ [VizRef](https://vizref.com/) — visual reference-board tool for creative workflows.
-- 🆓 [Material Archiv](https://materialarchiv.ch/) — curated material knowledge and reference collections for architecture and design.
 - ⚪ [MatWeb](https://www.matweb.com/) — searchable material properties database for engineering and product design.
 - ⚪ [Raumprobe](https://www.raumprobe.com/) — material library and surface references for architecture and interior design.
 
 ## Motion and Interactive Design
 
-- 💎 [Rive](https://rive.app/) — design interactive animations for apps, games, and websites.
 - 🆓 [GSAP](https://gsap.com/) — create performant, timeline-based web animations.
 - 🆓 [Motion](https://motion.dev/) — production-ready animation tools for JavaScript and React.
 - 🆓 [Theatre.js](https://www.theatrejs.com/) — author and control motion graphics and interactive web scenes.
+- 💎 [Rive](https://rive.app/) — design interactive animations for apps, games, and websites.
 - 💎 [LottieFiles](https://lottiefiles.com/) — create, edit, and ship lightweight Lottie animations.
 - 💎 [Jitter](https://jitter.video/) — create motion graphics for social media and product interfaces.
 - 💎 [Spline](https://spline.design/) — design and publish interactive 3D experiences for the web.
@@ -508,13 +508,13 @@ These services provide free access to at least some of their listed material. �
 ## Accessibility and Design QA
 
 - 🆓 [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) — check text and background contrast.
-- 💎 [Stark](https://www.getstark.co/) — accessibility tools for design and development.
 - 🆓 [Who Can Use](https://www.whocanuse.com/) — understand how color contrast affects different users.
 - 🆓 [Accessible Colors](https://accessible-colors.com/) — find accessible text and background combinations.
 - 🆓 [Color Oracle](https://colororacle.org/) — color blindness simulator.
 - 🆓 [WAVE](https://wave.webaim.org/) — evaluate web accessibility.
 - 🆓 [A11y Project](https://www.a11yproject.com/) — practical accessibility guidance.
 - 🆓 [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) — audit performance, accessibility, and more.
+- 💎 [Stark](https://www.getstark.co/) — accessibility tools for design and development.
 
 ## Motion and Interactive Design
 
@@ -536,41 +536,41 @@ These services provide free access to at least some of their listed material. �
 
 ### Tutorials and Learning Channels
 
-- 💎 [Tuts+](https://tutsplus.com/) — tutorials and courses covering graphic design, illustration, photography, and creative software.
 - 🆓 [Abduzeedo](https://abduzeedo.com/tutorial) — design tutorials, visual experiments, and creative inspiration.
 - 🆓 [TextureLabs](https://texturelabs.org/) — practical Photoshop tutorials, textures, and visual effects resources.
-- 💎 [Photoshop VIP](https://photoshopvip.net/category/tutorial) — Photoshop tutorials, techniques, and creative resources.
 - 🆓 [Design Buddy](https://designbuddy.substack.com/) — newsletter and learning resources for designers.
 - 🆓 [Product Design Roadmap](https://product-design-roadmap.com/) — structured roadmap for learning product design.
 - 🆓 [Adobe Learn](https://www.adobe.com/learn) — official creative software tutorials.
+- 🆓 [Nielsen Norman Group](https://www.nngroup.com/articles/) — UX research and usability articles.
+- 🆓 [Laws of UX](https://lawsofux.com/) — psychological principles for user experience.
+- 🆓 [Canva Design School](https://www.canva.com/designschool/) — design fundamentals and tutorials.
+- 💎 [Tuts+](https://tutsplus.com/) — tutorials and courses covering graphic design, illustration, photography, and creative software.
+- 💎 [Photoshop VIP](https://photoshopvip.net/category/tutorial) — Photoshop tutorials, techniques, and creative resources.
 - 💳 [DesignCourse](https://designcourse.com/) — UI/UX and web design learning.
 - 💳 [The Futur](https://thefutur.com/) — design, business, and creative career education.
 - 💳 [Flux Academy](https://www.flux-academy.com/) — web design and no-code education.
 - 💳 [Interaction Design Foundation](https://www.interaction-design.org/) — UX and interaction design courses.
-- 🆓 [Nielsen Norman Group](https://www.nngroup.com/articles/) — UX research and usability articles.
-- 🆓 [Laws of UX](https://lawsofux.com/) — psychological principles for user experience.
 - 💳 [Refactoring UI](https://www.refactoringui.com/) — practical interface design guidance.
 - 💳 [Learn UI Design](https://learnui.design/) — UI design courses and resources.
-- 🆓 [Canva Design School](https://www.canva.com/designschool/) — design fundamentals and tutorials.
 
 ## Communities and Newsletters
 
 - 🆓 [Designer Hangout](https://www.designerhangout.co/) — UX design community.
-- 💎 [ADPList](https://adplist.org/) — find mentors and mentoring sessions.
 - 🆓 [Ladies, Wine & Design](https://www.ladieswinedesign.com/) — community for women in creative fields.
-- ⚪ [AIGA](https://www.aiga.org/) — professional association for design.
 - 🆓 [It's Nice That](https://www.itsnicethat.com/) — creative culture and visual inspiration.
 - 🆓 [Creative Boom](https://www.creativeboom.com/) — creative industry news and interviews.
 - 🆓 [Sidebar](https://sidebar.io/) — design links and reading.
 - 🆓 [Muzli](https://muz.li/) — design inspiration and industry updates.
+- 💎 [ADPList](https://adplist.org/) — find mentors and mentoring sessions.
+- ⚪ [AIGA](https://www.aiga.org/) — professional association for design.
 
 ## Design Careers and Freelancing
 
 - 🆓 [Dribbble Jobs](https://dribbble.com/jobs) — design job listings.
 - 🆓 [Behance Jobs](https://www.behance.net/joblist) — creative job opportunities.
 - 🆓 [Working Not Working](https://workingnotworking.com/) — creative talent network.
-- 💎 [Contra](https://contra.com/) — independent work and portfolio platform.
 - 🆓 [AIGA Design Jobs](https://designjobs.aiga.org/) — design-focused job board.
+- 💎 [Contra](https://contra.com/) — independent work and portfolio platform.
 - 💎 [The Dots](https://the-dots.com/) — creative network and opportunities.
 
 ## Useful Design Utilities
@@ -579,19 +579,19 @@ These services provide free access to at least some of their listed material. �
 
 - 🆓 [Dark Reader](https://darkreader.org/) — browser extension that applies dark themes to websites for more comfortable viewing.
 - 🆓 [Chroma](https://chromewebstore.google.com/detail/chroma-eyedropper-color-p/pkgejkfioihnchalojepdkefnpejomgn) — pick HEX and RGB colors from webpages.
+- 🆓 [SVG Grabber](https://chromewebstore.google.com/detail/svg-grabber-get-all-the-s/eafjmnaiohflfhelegodfedimibnjpgp) — find and download SVG assets from webpages.
+- 🆓 [Allusion](https://allusion-app.github.io/) — open-source visual library manager for organizing image references and creative assets.
+- 🆓 [Squoosh](https://squoosh.app/) — optimize images in the browser.
+- 🆓 [SVGOMG](https://jakearchibald.github.io/svgomg/) — optimize SVG files.
+- 🆓 [Lorem Ipsum](https://www.lipsum.com/) — placeholder text generator.
 - 💎 [Fonts Ninja](https://www.fonts.ninja/) — identify typefaces used on websites.
 - 💎 [Mobile Simulator](https://mobile-simulator.com/) — preview websites in mobile and tablet device frames.
 - 💎 [Scribe](https://scribehow.com/) — capture workflows and generate step-by-step visual guides.
 - 💎 [FireShot](https://getfireshot.com/) — capture full-page website screenshots.
-- 🆓 [SVG Grabber](https://chromewebstore.google.com/detail/svg-grabber-get-all-the-s/eafjmnaiohflfhelegodfedimibnjpgp) — find and download SVG assets from webpages.
-- 🆓 [Allusion](https://allusion-app.github.io/) — open-source visual library manager for organizing image references and creative assets.
 - 💎 [Raindrop.io](https://raindrop.io/) — bookmark manager for collecting and organizing research, references, and inspiration.
 - 💎 [Remove.bg](https://www.remove.bg/) — remove image backgrounds.
 - 💎 [Cleanup.pictures](https://cleanup.pictures/) — remove unwanted objects from images.
 - 💎 [TinyPNG](https://tinypng.com/) — compress PNG and JPEG images.
-- 🆓 [Squoosh](https://squoosh.app/) — optimize images in the browser.
-- 🆓 [SVGOMG](https://jakearchibald.github.io/svgomg/) — optimize SVG files.
-- 🆓 [Lorem Ipsum](https://www.lipsum.com/) — placeholder text generator.
 - 💎 [QR Code Monkey](https://www.qrcode-monkey.com/) — create customizable QR codes.
 - 💎 [Convertio](https://convertio.co/) — convert between common file formats.
 
