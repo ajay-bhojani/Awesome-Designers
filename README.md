@@ -739,6 +739,89 @@ These services provide free access to at least some of their listed material. �
 - 🆓 [draw.io](https://www.drawio.com/) — free diagramming tool for flowcharts, wireframes, and technical diagrams.
 - 🆓 [ImageOptim](https://imageoptim.com/mac) — free, open-source macOS app for compressing images without visible quality loss.
 
+## Additional Design Resources
+
+### Product, Mobile UI, and UX Inspiration
+
+- 🆓 [UXfolio](https://uxfol.io/) — UX portfolio builder with guided case studies and portfolio templates.
+- 🆓 [Shape of AI](https://www.shapeof.ai/) — curated library of AI interface patterns and interaction examples.
+- ⚪ [ScreensDesign](https://screensdesign.com/) — mobile app screens, onboarding, and paywall design references.
+- 🆓 [Lookup.design](https://lookup.design/) — curated website and visual design discovery.
+- 💎 [Savee](https://savee.com/) — visual bookmarking and moodboards for creative inspiration.
+- 🆓 [Design Spells](https://designspells.com/) — collection of thoughtful interface details and interaction design.
+- 🆓 [Spotted in Prod](https://www.spottedinprod.com/) — short examples of real-world mobile interface interactions.
+- ⚪ [Uiland](https://uiland.design/) — mobile and web interface inspiration with user-flow references.
+- 🆓 [Pttrns](https://www.pttrns.com/) — mobile interface patterns and app design references.
+- 🆓 [iOS Icon Gallery](https://www.iosicongallery.com/) — archive of iOS, macOS, and watchOS app icons.
+- 🆓 [Appinspo](https://appinspo.com/) — mobile app interface and product design inspiration.
+- ⚪ [AppShots Design](https://appshots.design/) — gallery of mobile app screenshots and interface references.
+- 💎 [Raylight](https://raylight.app/) — create product showcase videos from screenshots and visual assets.
+- 🆓 [CSS Design Awards](https://www.cssdesignawards.com/) — showcase of award-winning websites and digital experiences.
+- 🆓 [The FWA](https://thefwa.com/) — archive of experimental websites and interactive digital projects.
+- 🆓 [The Webby Awards](https://www.webbyawards.com/) — award archive covering websites, apps, and digital experiences.
+- 🆓 [Apple Design Awards](https://developer.apple.com/design/awards/) — showcase of outstanding apps and games across Apple platforms.
+- 🆓 [UX Design Awards](https://ux-design-awards.com/) — showcase of user experience and product design projects.
+
+### Website and Landing Page Inspiration
+
+- 🆓 [Lapa Ninja](https://www.lapa.ninja/) — curated landing-page and website design inspiration.
+- ⚪ [One Page Love](https://onepagelove.com/) — single-page websites, portfolios, templates, and design resources.
+- 🆓 [Landing Love](https://landing.love/) — curated landing-page and website inspiration.
+- ⚪ [Unsection](https://unsection.com/) — searchable website sections, including hero, pricing, features, and calls to action.
+- 🆓 [Hoverstates](https://hoverstat.es/) — experimental and unconventional web design inspiration.
+- 🆓 [MaxiBestOf](https://maxibestof.one/) — website inspiration organized around layouts, sections, and typography.
+- 🆓 [Dark Design](https://www.dark.design/) — gallery of dark-themed website designs.
+- 🆓 [Recent Design](https://recent.design/) — curated website, branding, motion, and graphic design projects.
+
+### Branding and Visual Identity
+
+- 🆓 [The Brand Identity](https://the-brandidentity.com/) — branding, graphic design, and visual identity projects.
+- 🆓 [Logosystem](https://logosystem.co/) — curated logo marks, wordmarks, and identity inspiration.
+- 🆓 [Branding Style Guides](https://brandingstyleguides.com/) — archive of real-world brand identity guidelines.
+
+### Icons, Illustrations, Color, and Accessibility
+
+- 🆓 [Basicons](https://basicons.com/) — minimal icon library for interfaces and digital products.
+- 🆓 [Boxicons](https://boxicons.com/) — web-friendly icon library with multiple styles.
+- 🆓 [Circum Icons](https://circumicons.com/) — consistent line icons for user interfaces.
+- ⚪ [Craftwork](https://craftwork.design/) — marketplace of UI kits, icons, illustrations, mockups, and design assets.
+- ⚪ [Black Illustrations](https://blackillustrations.com/) — illustration collections featuring diverse characters and scenes.
+- 🆓 [Button Buddy](https://buttonbuddy.dev/) — reference for accessible button colors and contrast.
+- 🆓 [Cards for Humanity](https://cardsforhumanity.frog.co/) — interactive learning resource for accessibility and inclusive design.
+- 🆓 [Colorsinspo](https://colorsinspo.com/) — color palettes, gradients, and color inspiration.
+- ⚪ [ColorKit](https://colorkit.co/) — palette generation, gradients, and color conversion tools.
+- 🆓 [Colors and Fonts](https://www.colorsandfonts.com/) — color palettes and typography combinations.
+- 🆓 [Colors LOL](https://colors.lol/) — curated color combinations with descriptive names.
+- 🆓 [Contrast Grid](https://contrast-grid.eightshapes.com/) — compare multiple foreground and background color combinations for contrast.
+- ⚪ [Aditus](https://www.aditus.io/) — accessibility evaluation and contrast-checking resources.
+
+### 3D Assets and Photography
+
+- 🆓 [Poly Pizza](https://poly.pizza/) — library of low-poly 3D models.
+- ⚪ [Quixel Megascans](https://quixel.com/megascans) — scanned 3D assets, surfaces, and materials; check current access and licensing terms.
+- ⚪ [CGTrader](https://www.cgtrader.com/) — marketplace for 3D models, including free and paid listings.
+- ⚪ [TurboSquid](https://www.turbosquid.com/) — marketplace of professional 3D models and assets.
+- 💎 [KitBash3D](https://kitbash3d.com/) — 3D environment kits and production-ready assets.
+- 🆓 [darktable](https://www.darktable.org/) — open-source photography workflow application and RAW image editor.
+- 💳 [Capture One](https://www.captureone.com/) — professional photo editing and tethered capture software.
+- 💳 [Luminar Neo](https://skylum.com/luminar) — photo editor with AI-assisted editing tools.
+- 💳 [ON1 Photo RAW](https://www.on1.com/products/photo-raw/) — photo editing and RAW processing software.
+
+### UX Research and Creative Workflows
+
+- 💳 [Overflow](https://overflow.io/) — user-flow diagrams and UX storytelling presentations.
+- ⚪ [Useberry](https://www.useberry.com/) — usability testing for prototypes, websites, and digital products.
+- 💳 [FullStory](https://www.fullstory.com/) — digital experience analytics and session replay.
+- 💳 [Condens](https://condens.io/) — repository for organizing and analyzing UX research.
+- ⚪ [Readymag](https://readymag.com/) — visual tool for interactive websites, editorial layouts, and portfolios.
+
+### Typography and Font Discovery
+
+- 💳 [Fontspring](https://www.fontspring.com/) — marketplace for commercial fonts and typefaces.
+- 💳 [MyFonts](https://www.myfonts.com/) — font discovery and typeface licensing marketplace.
+- 🆓 [Identifont](https://www.identifont.com/) — identify typefaces through visual questions and characteristics.
+- ⚪ [WhatFontIs](https://www.whatfontis.com/) — identify fonts from images and visual samples.
+
 ## Contributing
 
 Contributions are welcome. If you know a useful design tool, resource, plugin, learning material, or community that belongs here, please read the [contribution guidelines](CONTRIBUTING.md) before submitting a pull request. Please also follow the [Code of Conduct](CODE_OF_CONDUCT.md).
