@@ -740,6 +740,7 @@ These services provide free access to at least some of their listed material. �
 
 - 🆓 [draw.io](https://www.drawio.com/) — free diagramming tool for flowcharts, wireframes, and technical diagrams.
 - 🆓 [ImageOptim](https://imageoptim.com/mac) — free, open-source macOS app for compressing images without visible quality loss.
+- 💎 [VectorizePNG](https://vectorizepng.com/) — trace PNG, JPG, and WebP images into editable SVG, PDF, EPS, and DXF vectors.
 
 ## Additional Design Resources
 
