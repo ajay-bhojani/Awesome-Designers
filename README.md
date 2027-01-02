@@ -516,6 +516,7 @@ AI features change quickly, and some products are bundled into larger subscripti
 - 💎 [Glif](https://glif.app/glifs) — create and share AI-powered image, video, and creative workflows.
 - 💎 [Lovart](https://www.lovart.ai/) — AI design agent for generating visual concepts and branded creative assets.
 - ⚪ [AnyCrawl](https://anycrawl.dev/) — open-source web crawler and extraction tools for preparing website content for AI workflows.
+- 💳 [GenPlenty](https://genplenty.com/image-to-video) — animate a product still with camera directions and preview the credit cost of different resolutions.
 - 💳 [Midjourney](https://www.midjourney.com/) — generate visual concepts and image variations.
 - 💳 [Visual Electric](https://visualelectric.com/) — AI-assisted image generation and visual exploration.
 
